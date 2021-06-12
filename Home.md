@@ -12,6 +12,8 @@ In your local directory: `${PROJECT_HOME}/src/main/resources/static/js` create a
 config = {
   url: "https://api.giphy.com/v1/gifs/search",
   key: "YOUR_KEY",
+  width: 300,
+  height: 150,
   sleep: 1000
 }
 ```
