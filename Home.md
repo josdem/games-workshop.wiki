@@ -1,5 +1,9 @@
 # Welcome to the games-workshop wiki!
 
+## Functionality
+
+* [US1 Create a color](US1)
+
 ## Confifguration
 
 In your local directory: `${PROJECT_HOME}/src/main/resources/static/js` create a directory called: `config` then inside create a file called `properties.js` with this content:
