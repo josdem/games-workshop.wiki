@@ -3,6 +3,7 @@
 ## Functionality
 
 * [US1 Create a color](US1)
+* [US2 Guess a number](US2)
 
 ## Confifguration
 
